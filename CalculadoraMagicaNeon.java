@@ -6,7 +6,7 @@ import javax.swing.*;
 /**
  * Classe que implementa uma calculadora gráfica com tema neon.
  * Suporta operações básicas (+, -, *, /) e números decimais.
- * A interface é construída com Swing e usa efeito de som ao clicar.
+ * A interface é construída com Swing.
  */
 public class CalculadoraMagicaNeon extends JFrame {
 
@@ -79,7 +79,7 @@ public class CalculadoraMagicaNeon extends JFrame {
 
     /**
      * Cria um botão estilizado com tema neon e configura suas ações.
-     * @param texto texto do botão
+     * @param texto do botão
      * @return JButton configurado
      */
     private JButton criarBotaoNeon(String texto) {
@@ -258,3 +258,4 @@ public class CalculadoraMagicaNeon extends JFrame {
         SwingUtilities.invokeLater(() -> new CalculadoraMagicaNeon().setVisible(true));
     }
 }
+
